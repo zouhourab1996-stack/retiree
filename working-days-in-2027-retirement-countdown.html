@@ -99,18 +99,17 @@ ezstandalone.cmd.push(function () {
 <p>These counts assume a Monday-to-Friday job that follows the federal schedule. Your employer may not. One source notes that Federal Reserve Banks stay open on December 31, 2027 even though federal offices close, and private employers set their own lists. If your workplace skips a holiday on this table, add that day back. If it gives extra days, subtract them. The method stays the same.</p>
 
 <h3>Turning the calendar into a retirement countdown</h3>
-<p>Calendar days understate how close a retirement date feels, because weekends and holidays vanish from your working life. Counting only working days on the federal calendar, and counting today (November 3, 2026), here is how many you have left to common end-of-quarter retirement dates:</p>
+<p>Calendar days understate how close a retirement date feels, because weekends and holidays vanish from your working life. Counting only working days on the federal calendar, and counting today <span id="wd-asof">December 31, 2026</span>, here is how many you have left to common end-of-quarter retirement dates (the figures recalculate from your own clock when the page loads):</p>
 <table>
-<thead><tr><th>Retirement date</th><th>Calendar days from Nov 3, 2026</th><th>Working days left</th></tr></thead>
+<thead><tr><th>Retirement date</th><th>Calendar days from today</th><th>Working days left (incl. today)</th></tr></thead>
 <tbody>
-<tr><td>December 31, 2026</td><td>58</td><td>40</td></tr>
-<tr><td>March 31, 2027</td><td>148</td><td>101</td></tr>
-<tr><td>June 30, 2027</td><td>239</td><td>164</td></tr>
-<tr><td>September 30, 2027</td><td>331</td><td>228</td></tr>
-<tr><td>December 31, 2027</td><td>423</td><td>289</td></tr>
+<tr><td>March 31, 2027</td><td data-cal="2027-03-31">90</td><td data-work="2027-03-31">62</td></tr>
+<tr><td>June 30, 2027</td><td data-cal="2027-06-30">181</td><td data-work="2027-06-30">125</td></tr>
+<tr><td>September 30, 2027</td><td data-cal="2027-09-30">273</td><td data-work="2027-09-30">189</td></tr>
+<tr><td>December 31, 2027</td><td data-cal="2027-12-31">365</td><td data-work="2027-12-31">250</td></tr>
 </tbody>
 </table>
-<p>The counts for 2026 also skip Veterans Day (November 11), Thanksgiving (November 26) and Christmas (December 25). Retire on December 31, 2027 and that Friday is itself a holiday, so your last working day on this calendar is Thursday, December 30.</p>
+<p>Retire on December 31, 2027 and that Friday is itself a holiday, so your last working day on this calendar is Thursday, December 30.</p>
 
 <h3>Three counting mistakes to avoid</h3>
 <ul>
@@ -177,5 +176,13 @@ Name: <b>Hedi Touati</b> · Country: <b>Tunisia</b> · Phone (reference): <b>+21
 <p class="note" style="color:#8d886f">We state official eligibility ages and count days — we do not give financial, tax or medical advice. © 2026 retiree.bond.</p>
 </div></footer>
 <script src="/app.js"></script>
+<script>(function(){var HOL={'2027-01-01':1,'2027-01-18':1,'2027-02-15':1,'2027-05-31':1,'2027-06-18':1,'2027-07-05':1,'2027-09-06':1,'2027-10-11':1,'2027-11-11':1,'2027-11-25':1,'2027-12-24':1,'2027-12-31':1};
+function iso(d){return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');}
+var now=new Date();now.setHours(0,0,0,0);
+var a=document.getElementById('wd-asof');if(a)a.textContent=now.toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'});
+document.querySelectorAll('[data-cal]').forEach(function(el){var p=el.getAttribute('data-cal').split('-');var end=new Date(+p[0],+p[1]-1,+p[2]);
+el.textContent=Math.round((end-now)/86400000);
+var w=0,d=new Date(now);while(d<=end){var day=d.getDay();if(day!==0&&day!==6&&!HOL[iso(d)])w++;d.setDate(d.getDate()+1);}
+var cell=document.querySelector('[data-work="'+el.getAttribute('data-cal')+'"]');if(cell)cell.textContent=w;});})();</script>
 </body>
 </html>
