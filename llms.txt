@@ -1,0 +1,26 @@
+# Retiree (retiree.bond)
+
+> Free retirement countdown tools: days, workdays, weekends and estimated paychecks
+> remaining until a chosen retirement date, plus eligibility-age guides by birth year
+> and last-day-of-work checklists. The site states official eligibility ages and counts
+> days; it does not give financial, tax or medical advice. No sign-up.
+
+## Key pages
+- [Homepage](https://retiree.bond/): live retirement countdown
+- [Retirement countdown calculator](https://retiree.bond/retirement-countdown-calculator.html)
+- [Working days until retirement](https://retiree.bond/working-days-until-retirement.html)
+- [Paychecks until retirement](https://retiree.bond/paychecks-until-retirement.html)
+- [Best dates to retire in 2027](https://retiree.bond/best-dates-to-retire.html)
+- [Working days in 2027](https://retiree.bond/working-days-in-2027-retirement-countdown.html)
+- [Retirement planning calendar 2027](https://retiree.bond/retirement-planning-calendar-2027.html)
+- [90-day retirement checklist](https://retiree.bond/retirement-countdown-90-day-checklist.html)
+- [30 days before retirement checklist](https://retiree.bond/30-days-before-retirement-checklist.html)
+
+## Birth-year eligibility guides
+- https://retiree.bond/born-1955.html through https://retiree.bond/born-1965.html (one page per birth year)
+- [Born 1943-1954](https://retiree.bond/born-1943-1954.html)
+
+## Site
+- [About](https://retiree.bond/about.html)
+- [Privacy](https://retiree.bond/privacy.html)
+- [Sitemap](https://retiree.bond/sitemap.xml)
